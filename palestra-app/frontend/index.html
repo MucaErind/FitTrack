@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestionale Palestra</title>
+    </head>
+<body>
+    <h1>Gestionale Palestra</h1>
+
+    <h2>Lista Utenti</h2>
+    <ul id="lista-utenti">
+        </ul>
+
+    <hr>
+
+    <h2>Previsione Fitness Nuovo Iscritto</h2>
+    <form id="prediction-form">
+        <input type="number" id="eta" placeholder="Età" required>
+        <select id="sesso" required>
+            <option value="M">Maschio</option>
+            <option value="F">Femmina</option>
+        </select>
+        <input type="number" id="sessioni" placeholder="Numero sessioni stimate/mese" required>
+        <input type="number" id="durata" placeholder="Durata media (min)" required>
+        <input type="number" id="peso" placeholder="Peso medio stimato (kg)" required>
+        <button type="submit">Esegui Previsione</button>
+    </form>
+    <h3>Risultato Previsione: <span id="risultato-previsione"></span></h3>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
